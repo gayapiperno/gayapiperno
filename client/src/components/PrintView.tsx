@@ -29,6 +29,7 @@ export function PrintView({ result }: PrintViewProps) {
       
       <div className="print-content">
         <div className="text-center mb-8">
+          <p className="text-lg text-gray-600 mb-2">Gaya Piperno</p>
           <h1 className="text-3xl font-bold mb-2">ProspettoMetro</h1>
           <h2 className="text-xl text-gray-600">Prospetto Ore Preventivate</h2>
         </div>

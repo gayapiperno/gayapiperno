@@ -80,9 +80,14 @@ export default function Home() {
               className="h-12 w-auto object-contain"
               data-testid="img-logo"
             />
-            <h1 className="text-2xl font-display font-bold" data-testid="text-app-title">
-              ProspettoMetro
-            </h1>
+            <div>
+              <h1 className="text-2xl font-display font-bold" data-testid="text-app-title">
+                ProspettoMetro
+              </h1>
+              <p className="text-sm text-muted-foreground" data-testid="text-author">
+                Gaya Piperno
+              </p>
+            </div>
           </div>
           <ThemeToggle />
         </div>
